@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
 Disallow: /chungsimun/admin.html
+Disallow: /chungsimun/404.html
 
 Sitemap: https://ihlee456-dotcom.github.io/chungsimun/sitemap.xml
